@@ -1,0 +1,10 @@
+label,konkuren,ulang,status,rata_ms,p95_ab_ms,p95_total_ms,gagal,rps
+replika,100,1,ABORT,,,,,
+replika,100,2,OK,23.971,37,37,0,4171.67
+replika,100,3,OK,23.796,36,36,0,4202.47
+replika,200,1,OK,4368.324,1536,1536,115,45.78
+replika,200,2,OK,4255.176,2121,2116,0,47.00
+replika,200,3,ABORT,,,,,
+replika,300,1,ABORT,,,,,
+replika,300,2,ABORT,,,,,
+replika,300,3,ABORT,,,,,

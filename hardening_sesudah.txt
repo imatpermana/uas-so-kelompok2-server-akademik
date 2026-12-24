@@ -1,0 +1,39 @@
+srv-akademik-250660121088
+Mon Dec 21 10:32:50 PM UTC 2026
+
+=== T9 izin siakad.db (target -rw-r-----) ===
+-rw-r----- 1 10001 10001 139264 Dec 21 05:46 /srv/data-siakad/data/siakad.db
+
+=== T3 banner Nginx host port 80 dan container port 8081 ===
+Server: nginx
+Server: nginx
+
+=== T2 SSH (nilai efektif) ===
+logingracetime 30
+maxauthtries 3
+clientaliveinterval 300
+clientalivecountmax 2
+x11forwarding no
+
+=== T8 AppArmor pada container ===
+/uas-api apparmor=docker-default
+/uas-nginx apparmor=docker-default
+24 profiles are in enforce mode.
+   docker-default
+   /usr/sbin/nginx (1403) docker-default
+
+=== T1 firewall ===
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+80/tcp                     ALLOW IN    Anywhere                  
+8081/tcp                   ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+80/tcp (v6)                ALLOW IN    Anywhere (v6)             
+8081/tcp (v6)              ALLOW IN    Anywhere (v6)             
+

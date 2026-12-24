@@ -1,0 +1,28 @@
+# Versi optimasi: dua replika API, cache Nginx untuk /api/jadwal
+# Pakai:  sudo docker compose -f docker-compose.opt.yml up -d --scale api=2
+services:
+  api:
+    build: ./api
+    environment:
+      SIAKAD_DB: /data/siakad.db
+    volumes:
+      - /srv/data-siakad/data:/data
+    cpus: 0.7
+    mem_limit: 256m
+    restart: unless-stopped
+    networks: [dalam]
+  nginx:
+    image: nginxinc/nginx-unprivileged:1.27-alpine
+    container_name: uas-nginx
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./web:/usr/share/nginx/html:ro
+    depends_on: [api]
+    cpus: 0.5
+    mem_limit: 64m
+    restart: unless-stopped
+    networks: [dalam]
+networks:
+  dalam: {}

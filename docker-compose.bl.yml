@@ -1,0 +1,28 @@
+# Variasi: satu API dengan antrean koneksi besar, Nginx biasa tanpa cache, tanpa replika
+services:
+  api:
+    build: ./api
+    container_name: uas-api
+    environment:
+      BACKLOG: "512"
+    volumes:
+      - /srv/data-siakad/data:/data
+    cpus: 1.0
+    mem_limit: 256m
+    restart: unless-stopped
+    networks: [dalam]
+  nginx:
+    image: nginxinc/nginx-unprivileged:1.27-alpine
+    container_name: uas-nginx
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./web:/usr/share/nginx/html:ro
+    depends_on: [api]
+    cpus: 0.5
+    mem_limit: 64m
+    restart: unless-stopped
+    networks: [dalam]
+networks:
+  dalam: {}

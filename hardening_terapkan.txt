@@ -1,0 +1,36 @@
+srv-akademik-250660121088
+Mon Dec 21 11:06:55 AM UTC 2026
+
+=== T9 batasi izin basis data ===
+-rw-r----- 1 10001 10001 139264 Dec 21 05:46 /srv/data-siakad/data/siakad.db
+
+=== T3 sembunyikan versi Nginx pada host ===
+21:	server_tokens off;
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+=== T2 kuatkan SSH (tanpa mematikan sandi, agar tidak terkunci) ===
+ssh dimuat ulang (jangan tutup sesi ini sebelum menguji login baru)
+
+=== T1 aktifkan firewall dengan jalur yang diperlukan dibuka lebih dulu ===
+Rules updated
+Rules updated (v6)
+Rules updated
+Rules updated (v6)
+Rules updated
+Rules updated (v6)
+Firewall is active and enabled on system startup
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+80/tcp                     ALLOW IN    Anywhere                  
+8081/tcp                   ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+80/tcp (v6)                ALLOW IN    Anywhere (v6)             
+8081/tcp (v6)              ALLOW IN    Anywhere (v6)             
+

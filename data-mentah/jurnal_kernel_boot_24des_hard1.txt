@@ -1,0 +1,1539 @@
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Linux version 6.8.0-163-generic (buildd@lcy02-amd64-014) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #163-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 15:11:42 UTC 2026 (Ubuntu 6.8.0-163.163-generic 6.8.12)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Command line: BOOT_IMAGE=/boot/vmlinuz-6.8.0-163-generic root=UUID=a7cb1ae1-09df-4765-9fdb-fec0fb32c2e4 ro
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: KERNEL supported cpus:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   Intel GenuineIntel
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   AMD AuthenticAMD
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   Hygon HygonGenuine
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   Centaur CentaurHauls
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   zhaoxin   Shanghai  
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: [Firmware Bug]: TSC doesn't count with P0 frequency!
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-provided physical RAM map:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x0000000000100000-0x000000007ffeffff] usable
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x000000007fff0000-0x000000007fffffff] ACPI data
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x00000000fec00000-0x00000000fec00fff] reserved
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x00000000fee00000-0x00000000fee00fff] reserved
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NX (Execute Disable) protection: active
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: APIC: Static calls initialized
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: SMBIOS 2.5 present.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: DMI: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Hypervisor detected: KVM
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: kvm-clock: Using msrs 4b564d01 and 4b564d00
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: kvm-clock: using sched offset of 8430475106 cycles
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: tsc: Detected 2370.480 MHz processor
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e820: remove [mem 0x000a0000-0x000fffff] usable
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: last_pfn = 0x7fff0 max_arch_pfn = 0x400000000
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: MTRR map: 3 entries (3 fixed + 0 variable; max 19), built from 8 variable MTRRs
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: CPU MTRRs all blank - virtualized system.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: found SMP MP-table at [mem 0x0009fbf0-0x0009fbff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: RAMDISK: [mem 0x2edc7000-0x336dafff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Early table checksum verification disabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: RSDP 0x00000000000E0000 000024 (v02 VBOX  )
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: XSDT 0x000000007FFF0030 00003C (v01 VBOX   VBOXXSDT 00000001 ASL  00000061)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: FACP 0x000000007FFF00F0 0000F4 (v04 VBOX   VBOXFACP 00000001 ASL  00000061)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: DSDT 0x000000007FFF02F0 002353 (v02 VBOX   VBOXBIOS 00000002 VBOX 0002AC32)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: FACS 0x000000007FFF0200 000040
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: FACS 0x000000007FFF0200 000040
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: APIC 0x000000007FFF0240 00005C (v02 VBOX   VBOXAPIC 00000001 ASL  00000061)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: SSDT 0x000000007FFF02A0 000045 (v01 VBOX   VBOXCPUT 00000002 VBOX 0002AC32)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Reserving FACP table memory at [mem 0x7fff00f0-0x7fff01e3]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Reserving DSDT table memory at [mem 0x7fff02f0-0x7fff2642]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Reserving FACS table memory at [mem 0x7fff0200-0x7fff023f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Reserving FACS table memory at [mem 0x7fff0200-0x7fff023f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Reserving APIC table memory at [mem 0x7fff0240-0x7fff029b]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Reserving SSDT table memory at [mem 0x7fff02a0-0x7fff02e4]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: No NUMA configuration found
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Faking a node at [mem 0x0000000000000000-0x000000007ffeffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NODE_DATA(0) allocated [mem 0x7ffc5000-0x7ffeffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Zone ranges:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   DMA32    [mem 0x0000000001000000-0x000000007ffeffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   Normal   empty
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   Device   empty
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Movable zone start for each node
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Early memory node ranges
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   node   0: [mem 0x0000000000001000-0x000000000009efff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   node   0: [mem 0x0000000000100000-0x000000007ffeffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffeffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: On node 0, zone DMA: 97 pages in unavailable ranges
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: On node 0, zone DMA32: 16 pages in unavailable ranges
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PM-Timer IO Port: 0x4008
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: IOAPIC[0]: apic_id 2, version 32, address 0xfec00000, GSI 0-23
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 low level)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x000fffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: [mem 0x80000000-0xfebfffff] available for PCI devices
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Booting paravirtualized kernel on KVM
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:2 nr_cpu_ids:2 nr_node_ids:1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: percpu: Embedded 86 pages/cpu s229376 r8192 d114688 u1048576
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pcpu-alloc: s229376 r8192 d114688 u1048576 alloc=1*2097152
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pcpu-alloc: [0] 0 1 
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: kvm-guest: PV spinlocks enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Kernel command line: BOOT_IMAGE=/boot/vmlinuz-6.8.0-163-generic root=UUID=a7cb1ae1-09df-4765-9fdb-fec0fb32c2e4 ro
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: random: crng init done
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Fallback order for Node 0: 0 
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Built 1 zonelists, mobility grouping on.  Total pages: 515824
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Policy zone: DMA32
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Memory: 1930888K/2096696K available (22528K kernel code, 4446K rwdata, 14476K rodata, 4952K init, 4752K bss, 165548K reserved, 0K cma-reserved)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ftrace: allocating 57959 entries in 228 pages
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ftrace: allocated 228 pages with 4 groups
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Dynamic Preempt: voluntary
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu: Preemptible hierarchical RCU implementation.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu:         RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=2.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:         Trampoline variant of Tasks RCU enabled.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:         Rude variant of Tasks RCU enabled.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:         Tracing variant of Tasks RCU enabled.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: RCU Tasks Rude: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: RCU Tasks Trace: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NR_IRQS: 524544, nr_irqs: 440, preallocated irqs: 16
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Console: colour VGA+ 80x25
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: printk: legacy console [tty0] enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Core revision 20230628
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: APIC: Switch to symmetric I/O mode setup
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x222b48fe512, max_idle_ns: 440795291648 ns
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Calibrating delay loop (skipped) preset value.. 4740.96 BogoMIPS (lpj=2370480)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Last level iTLB entries: 4KB 1024, 2MB 1024, 4MB 512
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Last level dTLB entries: 4KB 2048, 2MB 2048, 4MB 1024, 1GB 0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Spectre V2 : Mitigation: Retpolines
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: active return thunk: retbleed_return_thunk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: RETBleed: Mitigation: untrained return thunk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Speculative Return Stack Overflow: IBPB-extending microcode not applied!
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Speculative Return Stack Overflow: WARNING: See https://kernel.org/doc/html/latest/admin-guide/hw-vuln/srso.html for mitigation options.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: active return thunk: srso_return_thunk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Speculative Return Stack Overflow: Vulnerable: Safe RET, no microcode
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'standard' format.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Freeing SMP alternatives memory: 48K
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pid_max: default: 32768 minimum: 301
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: LSM: initializing lsm=lockdown,capability,landlock,yama,apparmor,integrity
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: landlock: Up and running.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Yama: becoming mindful.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: AppArmor: AppArmor initialized
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: VFS: Disk quotas dquot_6.6.0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: APIC calibration not consistent with PM-Timer: 138ms instead of 100ms
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: APIC delta adjusted to PM-Timer: 6285214 (8704297)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smpboot: CPU0: AMD Ryzen 5 4500U with Radeon Graphics (family: 0x17, model: 0x60, stepping: 0x1)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Performance Events: PMU not available due to virtualization, using software events only.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: signal: max sigframe size: 1776
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu: Hierarchical SRCU implementation.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rcu:         Max phase no-delay instances is 400.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NMI watchdog: Perf NMI watchdog permanently disabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smp: Bringing up secondary CPUs ...
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smpboot: x86: Booting SMP configuration:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: .... node  #0, CPUs:      #1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smp: Brought up 1 node, 2 CPUs
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smpboot: Max logical packages: 1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: smpboot: Total of 2 processors activated (9481.92 BogoMIPS)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: devtmpfs: initialized
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/mm: Memory block size: 128MB
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pinctrl core: initialized pinctrl subsystem
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PM: RTC time: 02:56:02, date: 2026-12-24
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: audit: initializing netlink subsys (disabled)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: audit: type=2000 audit(1798080972.185:1): state=initialized audit_enabled=0 res=1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: thermal_sys: Registered thermal governor 'fair_share'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: thermal_sys: Registered thermal governor 'bang_bang'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: thermal_sys: Registered thermal governor 'step_wise'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: thermal_sys: Registered thermal governor 'user_space'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: thermal_sys: Registered thermal governor 'power_allocator'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: cpuidle: using governor ladder
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: cpuidle: using governor menu
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: Using configuration type 1 for base access
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: Using configuration type 1 for extended access
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: mtrr: your CPUs had inconsistent variable MTRR settings
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: mtrr: probably your BIOS does not setup all CPUs.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: mtrr: corrected configuration.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Added _OSI(Module Device)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Added _OSI(Processor Device)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Added _OSI(Processor Aggregator Device)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: 2 ACPI AML tables successfully acquired and loaded
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: _OSC evaluation for CPUs failed, trying _PDC
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Interpreter enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PM: (supports S0 S5)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Using IOAPIC for interrupt routing
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: Using E820 reservations for host bridge windows
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: Enabled 2 GPEs in block 00 to 07
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpi PNP0A03:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpi PNP0A03:00: _OSC: platform does not support [PCIeCapability LTR DPC]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpi PNP0A03:00: _OSC: not requesting control; platform does not support [PCIeCapability]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpi PNP0A03:00: _OSC: OS requested [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpi PNP0A03:00: _OSC: platform willing to grant [PCIeHotplug SHPCHotplug PME AER]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: acpi PNP0A03:00: _OSC: platform retains control of PCIe features (AE_SUPPORT)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI host bridge to bus 0000:00
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: root bus resource [mem 0x80000000-0xfdffffff window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: root bus resource [bus 00-ff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.1: [8086:7111] type 00 class 0x01018a conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.1: BAR 4 [io  0xd000-0xd00f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: [15ad:0405] type 00 class 0x030000 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: BAR 0 [io  0xd010-0xd01f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: BAR 1 [mem 0xe0000000-0xe0ffffff pref]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: BAR 2 [mem 0xf0000000-0xf01fffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:03.0: [8086:100e] type 00 class 0x020000 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:03.0: BAR 0 [mem 0xf0200000-0xf021ffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:03.0: BAR 2 [io  0xd020-0xd027]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:04.0: [80ee:cafe] type 00 class 0x088000 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:04.0: BAR 0 [io  0xd040-0xd05f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:04.0: BAR 1 [mem 0xf0400000-0xf07fffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:04.0: BAR 2 [mem 0xf0800000-0xf0803fff pref]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:05.0: [8086:2415] type 00 class 0x040100 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:05.0: BAR 0 [io  0xd100-0xd1ff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:05.0: BAR 1 [io  0xd200-0xd23f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:06.0: [106b:003f] type 00 class 0x0c0310 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:06.0: BAR 0 [mem 0xf0804000-0xf0804fff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:07.0: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:07.0: quirk: [io  0x4000-0x403f] claimed by PIIX4 ACPI
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:07.0: quirk: [io  0x4100-0x410f] claimed by PIIX4 SMB
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0b.0: [8086:265c] type 00 class 0x0c0320 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0b.0: BAR 0 [mem 0xf0805000-0xf0805fff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: [8086:2829] type 00 class 0x010601 conventional PCI endpoint
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: BAR 0 [io  0xd240-0xd247]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: BAR 1 [io  0xd248-0xd24b]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: BAR 2 [io  0xd250-0xd257]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: BAR 3 [io  0xd258-0xd25b]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: BAR 4 [io  0xd260-0xd26f]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:0d.0: BAR 5 [mem 0xf0806000-0xf0807fff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:00.0: [Firmware Bug]: ACPI status differs from reality
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PCI: Interrupt link LNKA configured for IRQ 11
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PCI: Interrupt link LNKC configured for IRQ 9
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: iommu: Default domain type: Translated
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: iommu: DMA domain TLB invalidation policy: lazy mode
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: SCSI subsystem initialized
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: libata version 3.00 loaded.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: bus type USB registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usbcore: registered new interface driver usbfs
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usbcore: registered new interface driver hub
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usbcore: registered new device driver usb
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pps_core: LinuxPPS API ver. 1 registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PTP clock support registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: EDAC MC: Ver: 3.0.0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NetLabel: Initializing
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NetLabel:  domain hash size = 128
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NetLabel:  unlabeled traffic allowed by default
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: mctp: management component transport protocol core
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_MCTP protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: Using ACPI for IRQ routing
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: pci_cache_line_size set to 64 bytes
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e820: reserve RAM buffer [mem 0x0009fc00-0x0009ffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e820: reserve RAM buffer [mem 0x7fff0000-0x7fffffff]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: vgaarb: setting as boot VGA device
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: vgaarb: bridge control possible
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: vgaarb: loaded
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: Switched to clocksource kvm-clock
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: AppArmor: AppArmor Filesystem Enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pnp: PnP ACPI init
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pnp: PnP ACPI: found 2 devices
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_INET protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: TCP: Hash tables configured (established 16384 bind 16384)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_XDP protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci_bus 0000:00: resource 7 [mem 0x80000000-0xfdffffff window]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PCI: CLS 0 bytes, default 64
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x222b48fe512, max_idle_ns: 440795291648 ns
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Trying to unpack rootfs image as initramfs...
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clocksource: Switched to clocksource tsc
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: platform rtc_cmos: registered platform RTC device (no PNP device found)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Initialise system trusted keyrings
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Key type blacklist registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: workingset: timestamp_bits=36 max_order=19 bucket_order=0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: zbud: loaded
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: fuse: init (API version 7.39)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: integrity: Platform Keyring initialized
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: integrity: Machine keyring initialized
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Key type asymmetric registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Asymmetric key parser 'x509' registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: io scheduler mq-deadline registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: AC: AC Adapter [AC] (on-line)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: button: Power Button [PWRF]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: input: Sleep Button as /devices/LNXSYSTM:00/LNXSLPBN:00/input/input1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: button: Sleep Button [SLPF]
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: battery: Slot [BAT0] (battery present)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Linux agpgart interface v0.103
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: loop: module loaded
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata_piix 0000:00:01.1: version 2.13
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: scsi host0: ata_piix
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: scsi host1: ata_piix
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata1: PATA max UDMA/33 cmd 0x1f0 ctl 0x3f6 bmdma 0xd000 irq 14 lpm-pol 0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata2: PATA max UDMA/33 cmd 0x170 ctl 0x376 bmdma 0xd008 irq 15 lpm-pol 0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: bus type drm_connector registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: tun: Universal TUN/TAP device driver, 1.6
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PPP generic driver version 2.4.2
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ohci-pci 0000:00:06.0: OHCI PCI host controller
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ohci-pci 0000:00:06.0: new USB bus registered, assigned bus number 1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ohci-pci 0000:00:06.0: irq 22, io mem 0xf0804000
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 6.08
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb1: Product: OHCI PCI host controller
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb1: Manufacturer: Linux 6.8.0-163-generic ohci_hcd
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb1: SerialNumber: 0000:00:06.0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: hub 1-0:1.0: USB hub found
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: hub 1-0:1.0: 12 ports detected
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ehci-pci 0000:00:0b.0: EHCI Host Controller
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: i8042: PNP: PS/2 Controller [PNP0303:PS2K,PNP0f03:PS2M] at 0x60,0x64 irq 1,12
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ehci-pci 0000:00:0b.0: new USB bus registered, assigned bus number 2
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ehci-pci 0000:00:0b.0: irq 19, io mem 0xf0805000
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: serio: i8042 KBD port at 0x60,0x64 irq 1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: serio: i8042 AUX port at 0x60,0x64 irq 12
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata1.00: ATAPI: VBOX CD-ROM, 1.0, max UDMA/133
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: mousedev: PS/2 mouse device common for all mice
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input2
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ehci-pci 0000:00:0b.0: USB 2.0 started, EHCI 1.00
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: scsi 0:0:0:0: CD-ROM            VBOX     CD-ROM           1.0  PQ: 0 ANSI: 5
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rtc_cmos rtc_cmos: registered as rtc0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 6.08
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rtc_cmos rtc_cmos: setting system clock to 2026-12-24T02:56:03 UTC (1798080963)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: rtc_cmos rtc_cmos: alarms up to one day, 114 bytes nvram
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb2: Product: EHCI Host Controller
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: i2c_dev: i2c /dev entries driver
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb2: Manufacturer: Linux 6.8.0-163-generic ehci_hcd
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: device-mapper: uevent: version 1.0.3
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb usb2: SerialNumber: 0000:00:0b.0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: hub 2-0:1.0: USB hub found
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: hub 2-0:1.0: 12 ports detected
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ledtrig-cpu: registered to indicate activity on CPUs
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: drop_monitor: Initializing network drop monitor service
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sr 0:0:0:0: [sr0] scsi3-mmc drive: 32x/32x xa/form2 tray
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_INET6 protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: cdrom: Uniform CD-ROM driver Revision: 3.20
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Freeing initrd memory: 74832K
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sr 0:0:0:0: Attached scsi CD-ROM sr0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sr 0:0:0:0: Attached scsi generic sg0 type 5
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Segment Routing with IPv6
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: In-situ OAM (IOAM) with IPv6
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: NET: Registered PF_PACKET protocol family
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Key type dns_resolver registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: IPI shorthand broadcast: enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sched_clock: Marking stable (1910243772, 392413847)->(2430559168, -127901549)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: registered taskstats version 1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loading compiled-in X.509 certificates
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 3256409955a4e3d13895ea0bd648ff9875d11445'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: blacklist: Loading compiled-in revocation X.509 certificates
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Key type .fscrypt registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Key type fscrypt-provisioning registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb 1-1: new full-speed USB device number 2 using ohci-pci
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: cryptd: max_cpu_qlen set to 1000
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: AVX2 version of gcm_enc/dec engaged.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: AES CTR mode by8 optimization enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Key type encrypted registered
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: AppArmor: AppArmor sha256 policy hashing enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ima: No TPM chip found, activating TPM-bypass!
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loading compiled-in module X.509 certificates
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 3256409955a4e3d13895ea0bd648ff9875d11445'
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ima: Allocated hash algorithm: sha256
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ima: No architecture policies found
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: Initialising EVM extended attributes:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.selinux
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.SMACK64
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.SMACK64EXEC
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.SMACK64TRANSMUTE
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.SMACK64MMAP
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.apparmor
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.ima
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: security.capability
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: evm: HMAC attrs: 0x1
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: PM:   Magic number: 6:940:915
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: port serial8250:0.9: hash matches
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: RAS: Correctable Errors collector initialized.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: clk: Disabling unused clocks
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Freeing unused decrypted memory: 2028K
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Freeing unused kernel image (initmem) memory: 4952K
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Write protecting the kernel read-only data: 38912k
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Freeing unused kernel image (rodata/data gap) memory: 1908K
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Run /init as init process
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   with arguments:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:     /init
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:   with environment:
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:     HOME=/
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:     TERM=linux
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb 1-1: New USB device found, idVendor=80ee, idProduct=0021, bcdDevice= 1.00
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb 1-1: New USB device strings: Mfr=1, Product=3, SerialNumber=0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb 1-1: Product: USB Tablet
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usb 1-1: Manufacturer: VirtualBox
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: hid: raw HID events driver (C) Jiri Kosina
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usbcore: registered new interface driver usbhid
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: usbhid: USB HID core driver
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: input: VirtualBox USB Tablet as /devices/pci0000:00/0000:00:06.0/usb1/1-1/1-1:1.0/0003:80EE:0021.0001/input/input4
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: hid-generic 0003:80EE:0021.0001: input,hidraw0: USB HID v1.10 Mouse [VirtualBox USB Tablet] on usb-0000:00:06.0-1/input0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ACPI: video: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: input: Video Bus as /devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A03:00/LNXVIDEO:00/input/input5
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e1000: Intel(R) PRO/1000 Network Driver
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e1000: Copyright (c) 1999-2006 Intel Corporation.
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ahci 0000:00:0d.0: version 3.0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ahci 0000:00:0d.0: SSS flag set, parallel bus scan disabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ahci 0000:00:0d.0: AHCI 0001.0100 32 slots 1 ports 3 Gbps 0x1 impl SATA mode
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ahci 0000:00:0d.0: flags: 64bit ncq stag only ccc 
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: scsi host2: ahci
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata3: SATA max UDMA/133 abar m8192@0xf0806000 port 0xf0806100 irq 21 lpm-pol 0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input6
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata3: SATA link up 3.0 Gbps (SStatus 123 SControl 300)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata3.00: ATA-6: VBOX HARDDISK, 1.0, max UDMA/133
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata3.00: 52428800 sectors, multi 128: LBA48 NCQ (depth 32)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: ata3.00: configured for UDMA/133
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: scsi 2:0:0:0: Direct-Access     ATA      VBOX HARDDISK    1.0  PQ: 0 ANSI: 5
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: [sda] 52428800 512-byte logical blocks: (26.8 GB/25.0 GiB)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: Attached scsi generic sg1 type 0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: [sda] Write Protect is off
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: [sda] Mode Sense: 00 3a 00 00
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: [sda] Preferred minimum I/O size 512 bytes
+Dec 24 02:56:09 srv-akademik-250660121088 kernel:  sda: sda1 sda2
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: sd 2:0:0:0: [sda] Attached SCSI disk
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e1000 0000:00:03.0 eth0: (PCI:33MHz:32-bit) 08:00:27:74:b3:63
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e1000 0000:00:03.0 eth0: Intel(R) PRO/1000 Network Connection
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: e1000 0000:00:03.0 enp0s3: renamed from eth0
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: raid6: avx2x4   gen() 25346 MB/s
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: raid6: avx2x2   gen() 31501 MB/s
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: raid6: avx2x1   gen() 20862 MB/s
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: raid6: using algorithm avx2x2 gen() 31501 MB/s
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: raid6: .... xor() 17820 MB/s, rmw enabled
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: raid6: using avx2x2 recovery algorithm
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: xor: automatically using best checksumming function   avx       
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: async_tx: api initialized (async)
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: Btrfs loaded, zoned=yes, fsverity=yes
+Dec 24 02:56:09 srv-akademik-250660121088 kernel: EXT4-fs (sda2): mounted filesystem a7cb1ae1-09df-4765-9fdb-fec0fb32c2e4 ro with ordered data mode. Quota mode: none.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Inserted module 'autofs4'
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: systemd 255.4-1ubuntu8.19 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Detected virtualization oracle.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Detected architecture x86-64.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Hostname set to <srv-akademik-250660121088>.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Queued start job for default target graphical.target.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Created slice system-postgresql.slice - Slice /system/postgresql.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Created slice user.slice - User and Session Slice.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Reached target slices.target - Slice Units.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Reached target snapd.mounts-pre.target - Mounting snaps.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Reached target snapd.mounts.target - Mounted snaps.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Reached target swap.target - Swaps.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on multipathd.socket - multipathd control socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on syslog.socket - Syslog Socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-fsckd.socket - fsck to fsckd communication Socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-journald.socket - Journal Socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: systemd-pcrextend.socket - TPM2 PCR Extension (Varlink) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd-journald[301]: Collecting audit messages is disabled.
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting modprobe@dm_mod.service - Load Kernel Module dm_mod...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+Dec 24 02:56:09 srv-akademik-250660121088 systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: Starting modprobe@loop.service - Load Kernel Module loop...
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup was skipped because of an unmet condition check (ConditionFileIsExecutable=/usr/bin/ovs-vsctl).
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: systemd-fsck-root.service - File System Check on Root Device was skipped because of an unmet condition check (ConditionPathExists=!/run/initramfs/fsck-root).
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: systemd-pcrmachine.service - TPM2 PCR Machine ID Measurement was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: systemd-tpm2-setup-early.service - TPM2 SRK Setup (Early) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+Dec 24 02:56:10 srv-akademik-250660121088 systemd[1]: Started systemd-journald.service - Journal Service.
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: EXT4-fs (sda2): re-mounted a7cb1ae1-09df-4765-9fdb-fec0fb32c2e4 r/w.
+Dec 24 02:56:10 srv-akademik-250660121088 systemd-journald[301]: Received client request to flush runtime journal.
+Dec 24 02:56:10 srv-akademik-250660121088 systemd-journald[301]: /var/log/journal/30d1ade2eef74e0d81b904bfd4e3a685/system.journal: Journal file uses a different sequence number ID, rotating.
+Dec 24 02:56:10 srv-akademik-250660121088 systemd-journald[301]: Rotating system journal.
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: loop0: detected capacity change from 0 to 1048576
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: BTRFS: device label data-siakad devid 1 transid 111 /dev/loop0 scanned by mount (374)
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: BTRFS info (device loop0): first mount of filesystem 67d2a424-5850-43c7-b822-f3f93ad44f54
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: BTRFS info (device loop0): using crc32c (crc32c-intel) checksum algorithm
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: BTRFS info (device loop0): turning on async discard
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: BTRFS info (device loop0): enabling free space tree
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: BTRFS info (device loop0): use zstd compression, level 3
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.893:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=427 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.895:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=426 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.909:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=434 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.912:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=436 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.921:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=439 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.949:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=455 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.953:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=457 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.974:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="cam" pid=459 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.977:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-checkns" pid=462 comm="apparmor_parser"
+Dec 24 02:56:10 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080970.986:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-run" pid=465 comm="apparmor_parser"
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: e1000: enp0s3 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: vboxguest: host-version: 7.2.20r175154 0x8000000f
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: vbg_heartbeat_init: Setting up heartbeat to trigger every 2000 milliseconds
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: input: VirtualBox mouse integration as /devices/pci0000:00/0000:00:04.0/input/input7
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: piix4_smbus 0000:00:07.0: SMBus Host Controller at 0x4100, revision 0
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: intel_rapl_common: Found RAPL domain package
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: intel_rapl_common: Found RAPL domain core
+Dec 24 02:56:12 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: vgaarb: deactivate vga console
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: Console: switching to colour dummy device 80x25
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] FIFO at 0x00000000f0000000 size is 2048 kiB
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] VRAM at 0x00000000e0000000 size is 16384 kiB
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Running on SVGA version 2.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Capabilities: rect copy, cursor, cursor bypass, cursor bypass 2, alpha cursor, extended fifo, pitchlock, irq mask, gmr, traces, gmr2, screen object 2, command buffers, command buffers 2, gbobject, cap2 register, 
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Capabilities2: cursor mob, 
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] DMA map mode: Caching DMA mappings.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Legacy memory limits: VRAM = 16384 kB, FIFO = 2048 kB, surface = 507904 kB
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] MOB limits: max mob size = 1048576 kB, max mob pages = 262144
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Max GMR ids is 8192
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Max number of GMR pages is 1048576
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Maximum display memory size is 16384 kiB
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Screen Target display unit initialized
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Fifo max 0x00200000 min 0x00001000 cap 0x00000355
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Using command buffers with DMA pool.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] Available shader model: Legacy.
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: [drm] Initialized vmwgfx 2.20.0 20211206 for 0000:00:02.0 on minor 0
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: fbcon: vmwgfxdrmfb (fb0) is primary device
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: Console: switching to colour frame buffer device 160x50
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: vmwgfx 0000:00:02.0: [drm] fb0: vmwgfxdrmfb frame buffer device
+Dec 24 02:56:13 srv-akademik-250660121088 kernel: snd_intel8x0 0000:00:05.0: allow list rate for 1028:0177 is 48000
+Dec 24 02:56:15 srv-akademik-250660121088 kernel: loop1: detected capacity change from 0 to 8
+Dec 24 02:56:15 srv-akademik-250660121088 kernel: NET: Registered PF_QIPCRTR protocol family
+Dec 24 02:56:18 srv-akademik-250660121088 kernel: kauditd_printk_skb: 109 callbacks suppressed
+Dec 24 02:56:18 srv-akademik-250660121088 kernel: audit: type=1400 audit(1798080978.171:121): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1072 comm="apparmor_parser"
+Dec 24 02:56:19 srv-akademik-250660121088 kernel: Initializing XFRM netlink socket
+Dec 24 02:56:19 srv-akademik-250660121088 kernel: bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 7317063935 wd_nsec: 7317060071
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered blocking state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered disabled state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: veth26b14fa: entered allmulticast mode
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: veth26b14fa: entered promiscuous mode
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered blocking state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered disabled state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: vethad43381: entered allmulticast mode
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: vethad43381: entered promiscuous mode
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: eth0: renamed from veth1bc4e43
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered blocking state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered forwarding state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: eth0: renamed from veth26a5220
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered blocking state
+Dec 24 02:56:27 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered forwarding state
+Dec 24 02:56:34 srv-akademik-250660121088 systemd-journald[301]: /var/log/journal/30d1ade2eef74e0d81b904bfd4e3a685/user-1000.journal: Journal file uses a different sequence number ID, rotating.
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 37s! [swapper/0:0]
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: Modules linked in: nf_conntrack_netlink xt_nat veth xt_MASQUERADE bridge stp llc xfrm_user xfrm_algo xt_set ip_set nft_chain_nat nf_nat qrtr vxlan ip6_udp_tunnel udp_tunnel overlay snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr vmwgfx snd_pcm intel_rapl_common snd_timer joydev snd i2c_piix4 soundcore drm_ttm_helper ttm vboxguest input_leds serio_raw mac_hid cfg80211 ip6t_REJECT nf_reject_ipv6 xt_hl ip6t_rt ipt_REJECT nf_reject_ipv4 xt_LOG nf_log_syslog nft_limit xt_limit xt_addrtype xt_tcpudp xt_conntrack nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nft_compat nf_tables binfmt_misc sch_fq_codel dm_multipath msr efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 btrfs blake2b_generic raid10 raid456 async_raid6_recov async_memcpy async_pq async_xor async_tx xor raid6_pq libcrc32c raid1 raid0 crct10dif_pclmul crc32_pclmul polyval_clmulni polyval_generic ghash_clmulni_intel ahci e1000 sha256_ssse3 sha1_ssse3 vga16fb video libahci vgastate psmouse pata_acpi wmi hid_generic usbhid hid aesni_intel
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  crypto_simd cryptd
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: CPU: 0 PID: 0 Comm: swapper/0 Not tainted 6.8.0-163-generic #163-Ubuntu
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: RIP: 0010:pv_native_safe_halt+0xb/0x10
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: Code: 22 d7 31 ff e9 16 31 01 00 66 0f 1f 44 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 eb 07 0f 00 2d f9 8e 39 00 fb f4 <e9> f0 30 01 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 83
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: RSP: 0018:ffffffffa0603e18 EFLAGS: 00010246
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: RAX: 0000000000000000 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: RBP: ffffffffa0603e20 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffffffffa060fb40
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 0000000020ba4000 R15: 000000000008a000
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: FS:  0000000000000000(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: CR2: 000077d6c4113300 CR3: 0000000008adc000 CR4: 00000000000506f0
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  ? default_idle+0x9/0x30
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  arch_cpu_idle+0x9/0x10
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  default_idle_call+0x2c/0xf0
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  cpuidle_idle_call+0x11c/0x1f0
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  do_idle+0x97/0x100
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  cpu_startup_entry+0x2a/0x30
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  rest_init+0xde/0x100
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  ? acpi_enable_subsystem+0xe6/0x2a0
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  ? static_key_disable+0x1f/0x30
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  arch_call_rest_init+0xe/0x30
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  start_kernel+0x354/0x450
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  x86_64_start_reservations+0x18/0x30
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  x86_64_start_kernel+0xbf/0x110
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  secondary_startup_64_no_verify+0x184/0x18b
+Dec 24 02:59:00 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 02:59:00 srv-akademik-250660121088 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 37316394976 wd_nsec: 37316375205
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: evm: overlay not supported
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: veth1bc4e43: renamed from eth0
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered disabled state
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered disabled state
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: veth26b14fa (unregistering): left allmulticast mode
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: veth26b14fa (unregistering): left promiscuous mode
+Dec 24 02:59:01 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(veth26b14fa) entered disabled state
+Dec 24 02:59:02 srv-akademik-250660121088 kernel: veth26a5220: renamed from eth0
+Dec 24 02:59:02 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered disabled state
+Dec 24 02:59:02 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered disabled state
+Dec 24 02:59:02 srv-akademik-250660121088 kernel: vethad43381 (unregistering): left allmulticast mode
+Dec 24 02:59:02 srv-akademik-250660121088 kernel: vethad43381 (unregistering): left promiscuous mode
+Dec 24 02:59:02 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(vethad43381) entered disabled state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered blocking state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered disabled state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: vethf55a8db: entered allmulticast mode
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: vethf55a8db: entered promiscuous mode
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: eth0: renamed from veth4986555
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered blocking state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered forwarding state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered blocking state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered disabled state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: veth89e3dec: entered allmulticast mode
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: veth89e3dec: entered promiscuous mode
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: eth0: renamed from veth19df854
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered blocking state
+Dec 24 02:59:03 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered forwarding state
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 39s! [containerd-shim:2223]
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: Modules linked in: nf_conntrack_netlink xt_nat veth xt_MASQUERADE bridge stp llc xfrm_user xfrm_algo xt_set ip_set nft_chain_nat nf_nat qrtr vxlan ip6_udp_tunnel udp_tunnel overlay snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr vmwgfx snd_pcm intel_rapl_common snd_timer joydev snd i2c_piix4 soundcore drm_ttm_helper ttm vboxguest input_leds serio_raw mac_hid cfg80211 ip6t_REJECT nf_reject_ipv6 xt_hl ip6t_rt ipt_REJECT nf_reject_ipv4 xt_LOG nf_log_syslog nft_limit xt_limit xt_addrtype xt_tcpudp xt_conntrack nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nft_compat nf_tables binfmt_misc sch_fq_codel dm_multipath msr efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 btrfs blake2b_generic raid10 raid456 async_raid6_recov async_memcpy async_pq async_xor async_tx xor raid6_pq libcrc32c raid1 raid0 crct10dif_pclmul crc32_pclmul polyval_clmulni polyval_generic ghash_clmulni_intel ahci e1000 sha256_ssse3 sha1_ssse3 vga16fb video libahci vgastate psmouse pata_acpi wmi hid_generic usbhid hid aesni_intel
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  crypto_simd cryptd
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: CPU: 0 PID: 2223 Comm: containerd-shim Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RIP: 0010:futex_wake_mark+0x12/0x110
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: Code: 0f 1f 84 00 00 00 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 b8 01 00 00 00 48 89 e5 41 56 41 55 <49> 89 fd 41 54 49 89 f4 53 48 8b 5e 28 4c 8d 73 28 f0 0f c1 43 28
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f28066bd88 EFLAGS: 00010202
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RAX: 0000000000000001 RBX: 00000000ffffffff RCX: 0000000000000000
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RDX: ffffc9f28174fb30 RSI: ffffc9f28174fb18 RDI: ffffc9f28066bdb8
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RBP: ffffc9f28066bd98 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: 0000000000000001
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: R13: ffffc9f28066bdb8 R14: ffff892241895b08 R15: ffff892241895af0
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: FS:  000000c000358098(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: CR2: 00007fa86bfffd58 CR3: 000000000264c000 CR4: 00000000000506f0
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  futex_wake+0x150/0x190
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  do_futex+0x18e/0x260
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  __x64_sys_futex+0x12a/0x200
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  x64_sys_call+0x111/0x25a0
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  do_syscall_64+0x87/0x180
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? irqentry_exit_to_user_mode+0x38/0x1e0
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? irqentry_exit+0x43/0x50
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  entry_SYSCALL_64_after_hwframe+0x78/0x80
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RIP: 0033:0x479003
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: Code: 24 20 c3 cc cc cc cc 48 8b 7c 24 08 8b 74 24 10 8b 54 24 14 4c 8b 54 24 18 4c 8b 44 24 20 44 8b 4c 24 28 b8 ca 00 00 00 0f 05 <89> 44 24 30 c3 cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RSP: 002b:000000c000235bf0 EFLAGS: 00000212 ORIG_RAX: 00000000000000ca
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RAX: ffffffffffffffda RBX: 0000000000000001 RCX: 0000000000479003
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RDX: 0000000000000001 RSI: 0000000000000081 RDI: 0000000000bf7898
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: RBP: 000000c000235c40 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000212 R12: 000000c000235d10
+Dec 24 03:02:33 srv-akademik-250660121088 kernel: R13: 0000000000000001 R14: 000000c000283500 R15: 0000000000000001
+Dec 24 03:02:33 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered blocking state
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered disabled state
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: vetha0ceb63: entered allmulticast mode
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: vetha0ceb63: entered promiscuous mode
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: eth0: renamed from veth2ca4f92
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered blocking state
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered forwarding state
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered disabled state
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: veth2ca4f92: renamed from eth0
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered disabled state
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: vetha0ceb63 (unregistering): left allmulticast mode
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: vetha0ceb63 (unregistering): left promiscuous mode
+Dec 24 03:04:09 srv-akademik-250660121088 kernel: docker0: port 1(vetha0ceb63) entered disabled state
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu: INFO: rcu_preempt self-detected stall on CPU
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu:         0-...!: (1 ticks this GP) idle=66c4/1/0x4000000000000000 softirq=16845/16845 fqs=0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu:         (t=82059 jiffies g=27497 q=117 ncpus=2)
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread timer wakeup didn't happen for 82056 jiffies! g27497 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu:         Possible timer handling issue on cpu=0 timer-softirq=87804
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread starved for 82059 jiffies! g27497 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402 ->cpu=0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu:         Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: rcu: RCU grace-period kthread stack dump:
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: task:rcu_preempt     state:I stack:0     pid:18    tgid:18    ppid:2      flags:0x00004000
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  __schedule+0x279/0x6c0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? __pfx_rcu_gp_kthread+0x10/0x10
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  schedule+0x33/0x110
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  schedule_timeout+0x95/0x170
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? __pfx_process_timeout+0x10/0x10
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  rcu_gp_fqs_loop+0x105/0x590
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock_irq+0xe/0x50
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  rcu_gp_kthread+0xf2/0x1a0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  kthread+0xf2/0x120
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ret_from_fork+0x47/0x70
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ret_from_fork_asm+0x1b/0x30
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: CPU: 0 PID: 2185 Comm: containerd-shim Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RIP: 0010:get_task_cred+0x32/0x60
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: Code: e5 41 54 49 89 fc 53 e8 bc 51 09 00 49 8b 9c 24 c0 0b 00 00 48 85 db 74 32 48 8b 03 48 85 c0 74 eb 48 8d 50 01 f0 48 0f b1 13 <75> f0 c7 83 a8 00 00 00 00 00 00 00 e8 9d ac 09 00 48 89 d8 5b 41
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f2817bfbf8 EFLAGS: 00010246
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RAX: 0000000000000038 RBX: ffff89226f279840 RCX: 0000000000000000
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RDX: 0000000000000039 RSI: ffffc9f2817bfcf8 RDI: ffff89226f212900
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RBP: ffffc9f2817bfc08 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffff89226f212900
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: R13: ffffc9f2817bfcf8 R14: 0000000000000000 R15: 0000000000000017
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: FS:  000000c000281098(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: CR2: 000073c229447dd0 CR3: 000000000264c000 CR4: 00000000000506f0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  apparmor_task_kill+0x21/0x3b0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  security_task_kill+0x49/0x80
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  check_kill_permission+0xb3/0x130
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  do_send_specific+0x59/0xc0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  do_tkill+0x96/0xd0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  __x64_sys_tgkill+0x27/0x50
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  x64_sys_call+0x1dfd/0x25a0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  do_syscall_64+0x87/0x180
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? handle_pte_fault+0x1cb/0x1d0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? __handle_mm_fault+0x58a/0x790
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? __count_memcg_events+0x6b/0x120
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? count_memcg_events.constprop.0+0x2a/0x50
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? handle_mm_fault+0xad/0x380
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? irqentry_exit_to_user_mode+0x38/0x1e0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? irqentry_exit+0x43/0x50
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  ? exc_page_fault+0x94/0x1b0
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  entry_SYSCALL_64_after_hwframe+0x78/0x80
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RIP: 0033:0x478af6
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: Code: c3 cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc 48 8b 7c 24 08 48 8b 74 24 10 48 8b 54 24 18 b8 ea 00 00 00 0f 05 <c3> cc cc cc cc cc cc cc cc cc 8b 7c 24 08 48 8b 74 24 10 48 8b 54
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RSP: 002b:000000c000239e90 EFLAGS: 00000212 ORIG_RAX: 00000000000000ea
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RAX: ffffffffffffffda RBX: 0000000000000017 RCX: 0000000000478af6
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RDX: 0000000000000017 RSI: 00000000000008af RDI: 0000000000000880
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: RBP: 000000c000239eb0 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000212 R12: 000000c000239e98
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: R13: 00000000000000ff R14: 000000c00030c8c0 R15: 0000000000000001
+Dec 24 03:05:55 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: Sending NMI from CPU 0 to CPUs 1:
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: nmi_backtrace_stall_check: CPU 1: NMIs are not reaching exc_nmi() handler, last activity: 4295249164 jiffies ago.
+Dec 24 03:05:55 srv-akademik-250660121088 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 92137577349 wd_nsec: 92137528666
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: rcu: INFO: rcu_preempt self-detected stall on CPU
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: rcu:         0-...!: (1 ticks this GP) idle=cca4/1/0x4000000000000000 softirq=46153/46153 fqs=1
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: rcu:         (t=85336 jiffies g=86317 q=76 ncpus=2)
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: CPU: 0 PID: 620 Comm: systemd-network Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RIP: 0010:_raw_spin_unlock_irq+0x15/0x50
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: Code: 00 00 0f 1f 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 48 89 e5 e8 92 00 00 00 90 fb 0f 1f 44 00 00 <65> ff 0d 5c ce da 60 74 10 5d 31 c0 31 d2 31 c9 31 f6 31 ff e9 62
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f2806ebb68 EFLAGS: 00010246
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RAX: 0000000000000001 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffff892246168488
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RBP: ffffc9f2806ebb68 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffff892246168488
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 0000000000000001 R15: ffff8922466a3e00
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: FS:  00007c64e6f9a440(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: CR2: 00005f9f85984fc3 CR3: 0000000006624000 CR4: 00000000000506f0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  do_timerfd_settime+0x2e1/0x500
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  __x64_sys_timerfd_settime+0x9c/0x100
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? __secure_computing+0x87/0xf0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  x64_sys_call+0x201/0x25a0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  do_syscall_64+0x87/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_sock_setsockopt+0xbe/0x190
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? __sys_setsockopt+0x79/0xe0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? irqentry_exit+0x43/0x50
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  entry_SYSCALL_64_after_hwframe+0x78/0x80
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RIP: 0033:0x7c64e692a87e
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: Code: 0f 1f 40 00 48 8b 15 99 85 0d 00 f7 d8 64 89 02 b8 ff ff ff ff c3 66 0f 1f 44 00 00 f3 0f 1e fa 49 89 ca b8 1e 01 00 00 0f 05 <48> 3d 00 f0 ff ff 77 0a c3 66 0f 1f 84 00 00 00 00 00 48 8b 15 61
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RSP: 002b:00007ffdc732d098 EFLAGS: 00000246 ORIG_RAX: 000000000000011e
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RAX: ffffffffffffffda RBX: 0000590daaa75f90 RCX: 00007c64e692a87e
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RDX: 00007ffdc732d0a0 RSI: 0000000000000001 RDI: 0000000000000006
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: RBP: 00007ffdc732d0e0 R08: 00007ffdc732cf30 R09: 0000000000000000
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000246 R12: 0000000000000001
+Dec 24 03:09:11 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 0000590daaa75f90 R15: 0000590daaa75f90
+Dec 24 03:09:11 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: INFO: rcu_preempt self-detected stall on CPU
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 192555092340 wd_nsec: 192554990389
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         0-...!: (1 ticks this GP) idle=04c4/1/0x4000000000000000 softirq=96163/96163 fqs=0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         (t=192483 jiffies g=181065 q=48 ncpus=2)
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread starved for 192483 jiffies! g181065 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x0 ->cpu=1
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Watchdog timeout (limit 3min)!
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: RCU grace-period kthread stack dump:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: task:rcu_preempt     state:R
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Killing process 760 (systemd-logind) with signal SIGABRT.
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:   running task     stack:0     pid:18    tgid:18    ppid:2      flags:0x00004000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __schedule+0x279/0x6c0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_rcu_gp_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  schedule+0x33/0x110
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  schedule_timeout+0x95/0x170
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_process_timeout+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rcu_gp_fqs_loop+0x105/0x590
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock_irq+0xe/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rcu_gp_kthread+0xf2/0x1a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kthread+0xf2/0x120
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork+0x47/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork_asm+0x1b/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: Stack dump where RCU GP kthread last ran:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Sending NMI from CPU 0 to CPUs 1:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: NMI backtrace for cpu 1
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 1 PID: 791 Comm: cron Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0033:0x722ce2069122
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 89 c2 48 89 85 f8 fa ff ff 49 89 c7 48 29 da e8 34 7c ff ff 41 8b 45 20 85 c0 0f 84 98 00 00 00 41 80 3f 00 0f 84 8e 00 00 00 <48> 8b 05 37 c5 19 00 48 89 85 20 fb ff ff 48 85 c0 0f 85 4e 1f 00
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 002b:00007fff536b48c0 EFLAGS: 00010202
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000003 RBX: 000060e33ead5498 RCX: 0000000000000006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 000060e33ead5498 RDI: 00007fff536b4df0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: 00007fff536b4de0 R08: 0000000000000000 R09: 000060e3484f7e78
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 00007fff536b52b0 R11: 0000000000000246 R12: 0000000000000006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 00007fff536b4df0 R14: 00007fff536b4e40 R15: 000060e33ead5498
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  0000722ce229a840 GS:  0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 0 PID: 620 Comm: systemd-network Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:_raw_spin_unlock_irq+0x15/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 00 00 0f 1f 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 48 89 e5 e8 92 00 00 00 90 fb 0f 1f 44 00 00 <65> ff 0d 5c ce da 60 74 10 5d 31 c0 31 d2 31 c9 31 f6 31 ff e9 62
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f2806ebcb8 EFLAGS: 00010246
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000001 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffff892246168488
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f2806ebcb8 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffff892246168488
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 0000000000000001 R15: ffff8922466a3e00
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  00007c64e6f9a440(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 0000797a80a8b490 CR3: 0000000006624000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  do_timerfd_settime+0x2e1/0x500
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __x64_sys_timerfd_settime+0x9c/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  x64_sys_call+0x201/0x25a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  do_syscall_64+0x87/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? switch_fpu_return+0x55/0xf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x9c/0xe0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __seccomp_filter+0x371/0x580
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? irqentry_exit+0x43/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  entry_SYSCALL_64_after_hwframe+0x78/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0033:0x7c64e692a87e
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 0f 1f 40 00 48 8b 15 99 85 0d 00 f7 d8 64 89 02 b8 ff ff ff ff c3 66 0f 1f 44 00 00 f3 0f 1e fa 49 89 ca b8 1e 01 00 00 0f 05 <48> 3d 00 f0 ff ff 77 0a c3 66 0f 1f 84 00 00 00 00 00 48 8b 15 61
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 002b:00007ffdc732d098 EFLAGS: 00000246 ORIG_RAX: 000000000000011e
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: ffffffffffffffda RBX: 0000590daaa75f90 RCX: 00007c64e692a87e
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 00007ffdc732d0a0 RSI: 0000000000000001 RDI: 0000000000000006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: 00007ffdc732d0e0 R08: 00007ffdc732cf30 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000246 R12: 0000000000000001
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 0000590daaa75f90 R15: 0000590daaa75f90
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: INFO: rcu_preempt self-detected stall on CPU
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         0-...!: (1 ticks this GP) idle=04d4/1/0x4000000000000000 softirq=96217/96217 fqs=0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         (t=209053 jiffies g=181165 q=205 ncpus=2)
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread timer wakeup didn't happen for 209050 jiffies! g181165 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         Possible timer handling issue on cpu=0 timer-softirq=864705
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread starved for 209053 jiffies! g181165 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402 ->cpu=0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: RCU grace-period kthread stack dump:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: watchdog: BUG: soft lockup - CPU#1 stuck for 195s! [kworker/1:2H:1379]
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: task:rcu_preempt     state:I
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Modules linked in: nf_conntrack_netlink xt_nat veth
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  stack:0     pid:18    tgid:18    ppid:2      flags:0x00004000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xt_MASQUERADE bridge
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  stp llc
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xfrm_user xfrm_algo xt_set ip_set nft_chain_nat nf_nat qrtr vxlan ip6_udp_tunnel udp_tunnel
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __schedule+0x279/0x6c0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  overlay snd_intel8x0 snd_ac97_codec
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ac97_bus
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  intel_rapl_msr vmwgfx snd_pcm intel_rapl_common snd_timer
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_rcu_gp_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  joydev snd
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  schedule+0x33/0x110
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  i2c_piix4 soundcore drm_ttm_helper
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  schedule_timeout+0x95/0x170
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ttm vboxguest input_leds serio_raw mac_hid
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_process_timeout+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  cfg80211 ip6t_REJECT
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rcu_gp_fqs_loop+0x105/0x590
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_reject_ipv6 xt_hl
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip6t_rt ipt_REJECT
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock_irq+0xe/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_reject_ipv4 xt_LOG nf_log_syslog
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rcu_gp_kthread+0xf2/0x1a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nft_limit xt_limit xt_addrtype xt_tcpudp
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kthread+0xf2/0x120
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xt_conntrack nf_conntrack
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_defrag_ipv6 nf_defrag_ipv4
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork+0x47/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nft_compat
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_tables binfmt_misc sch_fq_codel
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork_asm+0x1b/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  dm_multipath msr efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 btrfs blake2b_generic raid10 raid456 async_raid6_recov async_memcpy async_pq async_xor async_tx xor
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  raid6_pq libcrc32c raid1 raid0 crct10dif_pclmul crc32_pclmul polyval_clmulni polyval_generic ghash_clmulni_intel ahci e1000 sha256_ssse3 sha1_ssse3 vga16fb video libahci vgastate psmouse pata_acpi wmi hid_generic usbhid hid aesni_intel crypto_simd cryptd
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 0 PID: 620 Comm: systemd-network Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: 
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 1 PID: 1379 Comm: kworker/1:2H Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:__srcu_read_lock+0x7/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 0f 0b 8b 03 83 f8 02 75 a9 0f 0b eb a5 cc cc cc cc cc cc 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 8b 07 <48> 8b 57 08 55 83 e0 01 48 89 e5 89 c1 65 48 ff 04 ca f0 83 44 24
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f2806ebaa0 EFLAGS: 00010246
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 00000000000000cb RBX: ffff892247b56100 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffffffffa110f910
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f2806ebab8 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffff892247b56358
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: ffff892247b561a8 R14: ffffffff9f772980 R15: ffff89227ac3bd80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  00007c64e6f9a440(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 00007662d5200024 CR3: 0000000006624000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Workqueue: kblockd blk_mq_run_work_fn
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: 
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:_raw_spin_unlock_irqrestore+0x21/0x60
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? fsnotify_grab_connector+0x1b/0x90
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 49 89 f0 48 89 e5 e8 9f 09 00 00 90 41 f7 c0 00 02 00 00 74 06 fb 0f 1f 44 00 00 <65> ff 0d 60 d7 da 60 74 13 5d 31 c0 31 d2 31 c9 31 f6 31 ff 45 31
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f281967c20 EFLAGS: 00010206
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  fsnotify_destroy_marks+0x2a/0x1a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000001 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000293 RDI: ffff892241c79d80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f281967c20 R08: 0000000000000293 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: 0000000000000293
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __fsnotify_inode_delete+0x15/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: ffff892249ff0000 R14: ffff892248a63000 R15: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __destroy_inode+0x84/0x1a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  0000000000000000(0000) GS:ffff8922bdd00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  destroy_inode+0x29/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 000000c00014c000 CR3: 0000000007666000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  evict+0x1b2/0x2b0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock_irqrestore+0x11/0x60
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ata_scsi_queuecmd+0x52/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  scsi_dispatch_cmd+0x91/0x240
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? skb_dequeue+0x5f/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  scsi_queue_rq+0x2d5/0x6a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  iput+0x144/0x250
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blk_mq_dispatch_rq_list+0x137/0x520
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  dentry_unlink_inode+0x158/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __dentry_kill+0x73/0x220
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? sbitmap_get+0x73/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  dput+0xef/0x1b0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __fput+0xf7/0x2e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __blk_mq_do_dispatch_sched+0xbb/0x300
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __fput_sync+0x1c/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __x64_sys_close+0x3e/0x90
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? os_xsave+0x2e/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  x64_sys_call+0x1fec/0x25a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __blk_mq_sched_dispatch_requests+0x151/0x190
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  do_syscall_64+0x87/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? finish_task_switch.isra.0+0x93/0x300
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blk_mq_sched_dispatch_requests+0x2f/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __sys_sendmsg+0x89/0xf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blk_mq_run_work_fn+0x72/0x90
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  process_one_work+0x184/0x3a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  worker_thread+0x18b/0x330
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_worker_thread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kthread+0xf2/0x120
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork+0x47/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_epoll_wait+0xdb/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork_asm+0x1b/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? restore_fpregs_from_fpstate+0x3d/0xd0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? switch_fpu_return+0x55/0xf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x9c/0xe0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __task_pid_nr_ns+0x62/0xf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? arch_exit_to_user_mode_prepare.isra.0+0x1a/0xe0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? syscall_exit_to_user_mode+0x43/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? do_syscall_64+0x94/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? irqentry_exit+0x43/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  entry_SYSCALL_64_after_hwframe+0x78/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0033:0x7c64e6916604
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 00 f7 d8 64 89 01 48 83 c8 ff c3 66 2e 0f 1f 84 00 00 00 00 00 90 f3 0f 1e fa 80 3d 45 4a 0f 00 00 74 13 b8 03 00 00 00 0f 05 <48> 3d 00 f0 ff ff 77 3c c3 0f 1f 00 55 48 89 e5 48 83 ec 10 89 7d
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 002b:00007ffdc732ce98 EFLAGS: 00000202 ORIG_RAX: 0000000000000003
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: ffffffffffffffda RBX: 0000000000000017 RCX: 00007c64e6916604
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000017
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: 00007ffdc732ceb0 R08: 00007ffdc732cf30 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 00007ffdc732cea4 R11: 0000000000000202 R12: 00007c64e6f9a2c8
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 00007ffdc732cf30 R15: 0000000000000001
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Sending NMI from CPU 0 to CPUs 1:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: NMI backtrace for cpu 1
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 1 PID: 1379 Comm: kworker/1:2H Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Workqueue: kblockd blk_mq_run_work_fn
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:ahci_handle_port_intr+0x5c/0xf0 [libahci]
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: ec 08 eb 3b 48 8b 87 b8 3a 00 00 48 8b 50 20 8b 47 2c 48 8b 52 08 c1 e0 07 48 8d b4 02 00 01 00 00 48 8d 46 10 8b 56 10 89 10 <e8> 5f fe ff ff 41 b8 01 00 00 00 48 83 c3 01 41 3b 5e 18 73 3e 83
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f2800f0d50 EFLAGS: 00010056
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: ffffc9f280202110 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000008 RSI: ffffc9f280202100 RDI: ffff892249ff0000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f2800f0d80 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: 0000000000000001
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000001 R14: ffff892241c79d80 R15: ffff8922411c8600
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  0000000000000000(0000) GS:ffff8922bdd00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 000000c00014c000 CR3: 0000000007666000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <IRQ>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ahci_single_level_irq_intr+0x41/0x70 [libahci]
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __handle_irq_event_percpu+0x4f/0x1b0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  handle_irq_event+0x39/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  handle_fasteoi_irq+0x7d/0x200
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __common_interrupt+0x51/0xf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  common_interrupt+0x44/0xb0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  asm_common_interrupt+0x27/0x40
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:handle_softirqs+0x74/0x340
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 01 00 00 c7 45 c0 0a 00 00 00 44 89 65 ac 4c 89 7d b8 40 88 7d c7 48 89 5d b0 65 66 c7 05 ca 1d f2 61 00 00 fb 0f 1f 44 00 00 <41> ba ff ff ff ff 45 0f bc d5 41 83 c2 01 0f 84 9b 00 00 00 48 c7
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f2800f0f58 EFLAGS: 00010202
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 000000010017f436 RBX: ffff892246c00000 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f2800f0fb8 R08: 0000000000000282 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: 0000000004208060
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000282 R14: 0000000000000000 R15: 000000010017f438
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __irq_exit_rcu+0xd9/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  irq_exit_rcu+0xe/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  sysvec_apic_timer_interrupt+0x92/0xd0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </IRQ>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  asm_sysvec_apic_timer_interrupt+0x1b/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:_raw_spin_unlock_irqrestore+0x21/0x60
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 49 89 f0 48 89 e5 e8 9f 09 00 00 90 41 f7 c0 00 02 00 00 74 06 fb 0f 1f 44 00 00 <65> ff 0d 60 d7 da 60 74 13 5d 31 c0 31 d2 31 c9 31 f6 31 ff 45 31
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f281967c20 EFLAGS: 00010206
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000001 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000293 RDI: ffff892241c79d80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f281967c20 R08: 0000000000000293 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: 0000000000000293
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: ffff892249ff0000 R14: ffff892248a63000 R15: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ata_scsi_queuecmd+0x52/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  scsi_dispatch_cmd+0x91/0x240
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  scsi_queue_rq+0x2d5/0x6a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blk_mq_dispatch_rq_list+0x137/0x520
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? sbitmap_get+0x73/0x180
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __blk_mq_do_dispatch_sched+0xbb/0x300
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? os_xsave+0x2e/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __blk_mq_sched_dispatch_requests+0x151/0x190
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? finish_task_switch.isra.0+0x93/0x300
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blk_mq_sched_dispatch_requests+0x2f/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blk_mq_run_work_fn+0x72/0x90
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  process_one_work+0x184/0x3a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  worker_thread+0x18b/0x330
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_worker_thread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kthread+0xf2/0x120
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork+0x47/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork_asm+0x1b/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: State 'stop-watchdog' timed out. Killing.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Killing process 366 (systemd-udevd) with signal SIGKILL.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: State 'stop-watchdog' timed out. Killing.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: Killing process 301 (systemd-journal) with signal SIGKILL.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: State 'stop-watchdog' timed out. Killing.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Killing process 460 (systemd-timesyn) with signal SIGKILL.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Failed to kill control group /system.slice/systemd-timesyncd.service, ignoring: Invalid argument
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: State 'stop-watchdog' timed out. Killing.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Killing process 760 (systemd-logind) with signal SIGKILL.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: State 'stop-watchdog' timed out. Killing.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: Killing process 458 (systemd-resolve) with signal SIGKILL.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: Main process exited, code=killed, status=9/KILL
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Main process exited, code=killed, status=9/KILL
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Failed with result 'watchdog'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Scheduled restart job, restart counter is at 1.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-timesyncd.service - Network Time Synchronization...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Main process exited, code=killed, status=9/KILL
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Consumed 2.785s CPU time.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: Main process exited, code=killed, status=9/KILL
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: Failed with result 'watchdog'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Main process exited, code=killed, status=9/KILL
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Failed with result 'watchdog'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd-journald[29880]: Collecting audit messages is disabled.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd-journald[29880]: File /var/log/journal/30d1ade2eef74e0d81b904bfd4e3a685/system.journal corrupted or uncleanly shut down, renaming and replacing.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Scheduled restart job, restart counter is at 1.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: Scheduled restart job, restart counter is at 1.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Scheduled restart job, restart counter is at 1.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-resolved.service - Network Name Resolution...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: modprobe@drm.service: Deactivated successfully.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Finished modprobe@drm.service - Load Kernel Module drm.
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: INFO: rcu_preempt self-detected stall on CPU
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: watchdog: BUG: soft lockup - CPU#1 stuck for 711s! [containerd-shim:2245]
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         0-...!: (1 ticks this GP) idle=04ec/0/0x3 softirq=96492/96492 fqs=0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Modules linked in: nf_conntrack_netlink
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         (t=763264 jiffies g=181349 q=205 ncpus=2)
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread timer wakeup didn't happen for 763261 jiffies! g181349 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xt_nat
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         Possible timer handling issue on cpu=0 timer-softirq=864799
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  veth
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: rcu_preempt kthread starved for 763264 jiffies! g181349 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402 ->cpu=0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xt_MASQUERADE
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu:         Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  bridge stp llc
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: rcu: RCU grace-period kthread stack dump:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xfrm_user xfrm_algo
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: task:rcu_preempt     state:I
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xt_set ip_set
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  stack:0     pid:18    tgid:18    ppid:2      flags:0x00004000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nft_chain_nat nf_nat
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  qrtr vxlan
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip6_udp_tunnel udp_tunnel overlay snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr vmwgfx snd_pcm intel_rapl_common snd_timer
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __schedule+0x279/0x6c0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  joydev
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  snd i2c_piix4 soundcore drm_ttm_helper ttm
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_rcu_gp_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  vboxguest
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  schedule+0x33/0x110
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  input_leds serio_raw mac_hid cfg80211
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  schedule_timeout+0x95/0x170
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip6t_REJECT nf_reject_ipv6 xt_hl
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_process_timeout+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip6t_rt ipt_REJECT
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rcu_gp_fqs_loop+0x105/0x590
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_reject_ipv4 xt_LOG nf_log_syslog
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nft_limit xt_limit
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock_irq+0xe/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  xt_addrtype xt_tcpudp xt_conntrack
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rcu_gp_kthread+0xf2/0x1a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nft_compat
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kthread+0xf2/0x120
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nf_tables binfmt_misc
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  sch_fq_codel dm_multipath msr
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork+0x47/0x70
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  efi_pstore
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_kthread+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  nfnetlink dmi_sysfs ip_tables
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ret_from_fork_asm+0x1b/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  x_tables autofs4 btrfs
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  blake2b_generic raid10 raid456 async_raid6_recov async_memcpy async_pq async_xor async_tx xor raid6_pq libcrc32c raid1 raid0 crct10dif_pclmul crc32_pclmul polyval_clmulni polyval_generic ghash_clmulni_intel ahci e1000 sha256_ssse3 sha1_ssse3 vga16fb video libahci vgastate psmouse pata_acpi wmi
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 0 PID: 0 Comm: swapper/0 Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  hid_generic usbhid
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  hid aesni_intel crypto_simd cryptd
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:kmem_cache_alloc_node+0xe9/0x370
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 1 PID: 2245 Comm: containerd-shim Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 02 00 00 41 83 fd ff 74 10 48 8b 00 48 c1 e8 36 41 39 c5 0f 85 f1 01 00 00 41 8b 47 28 49 8b 9f b8 00 00 00 49 8b 37 48 01 f8 <48> 33 18 48 89 c1 48 89 f8 48 0f c9 48 31 cb 48 8d 8a 00 20 00 00
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffc9f280003930 EFLAGS: 00010282
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:irqentry_exit_to_user_mode+0x8a/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: ffff892279b091e0 RBX: 9d483e4dc5785bbb RCX: ffffc9f2800039df
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 74 bf da 01 89 c0 48 0f a3 02 0f 82 38 01 00 00 65 48 8b 04 25 80 43 03 00 48 8b 18 f7 c3 0e 30 02 00 74 a2 fb 0f 1f 44 00 00 <f6> c3 08 0f 85 86 00 00 00 f6 c7 10 0f 85 8b 00 00 00 f6 c7 20 0f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 00000001943de000 RSI: 000000000003ded0 RDI: ffff892279b09080
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f280003980 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0000:ffffc9f280deff00 EFLAGS: 00010202
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: ffff892244f76100 R11: 0000000000000000 R12: 0000000000082820
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: 
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 00000000ffffffff R14: 00000000000002c0 R15: ffff8922412a7600
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000008 RBX: 0000000000000008 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffffc9f280deff58
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  0000000000000000(0000) GS:ffff8922bdc00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f280deff18 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffff89224a1ca900
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: ffffc9f280deff58 R14: 0000000000000000 R15: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  000000c000216098(0000) GS:ffff8922bdd00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 00007516fb069080 CR3: 0000000006624000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 000075909616b000 CR3: 0000000003320000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <IRQ>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  irqentry_exit+0x43/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  sysvec_reschedule_ipi+0x69/0x110
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  asm_sysvec_reschedule_ipi+0x1b/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? kmalloc_reserve+0x9f/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0033:0x413576
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc 49 3b 66 10 0f 86 a0 00 00 00 55 48 89 e5 48 83 ec 18 31 c9 86 08 <f6> c1 01 74 7d 4c 89 74 24 10 f6 c1 02 74 0f 48 89 44 24 28 e8 91
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 002b:000000c00004af28 EFLAGS: 00010246
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_default_wake_function+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: 
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000bf5f70 RBX: 0000000000bf4860 RCX: 0000000000000001
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000001 RSI: 000000c000042f08 RDI: 000000c000082540
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kmalloc_reserve+0x9f/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: 000000c00004af40 R08: 0000000000000001 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000212 R12: 000000c0001cdd10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __alloc_skb+0x8a/0x1b0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000001 R14: 000000c000082540 R15: 0000000000000003
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __tcp_send_ack.part.0+0x3e/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  tcp_send_ack+0x1e/0x40
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __tcp_ack_snd_check+0x5a/0x230
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  tcp_rcv_established+0x28f/0x7b0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? security_sock_rcv_skb+0x39/0x60
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  tcp_v4_do_rcv+0x16d/0x2a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  tcp_v4_rcv+0xb6a/0xbf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? raw_v4_input+0x141/0x260
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip_protocol_deliver_rcu+0x3c/0x210
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip_local_deliver_finish+0x77/0xa0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip_local_deliver+0x6e/0x120
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_ip_local_deliver_finish+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip_sublist_rcv_finish+0x6f/0x80
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip_sublist_rcv+0x186/0x230
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_ip_rcv_finish+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ip_list_rcv+0x102/0x140
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __netif_receive_skb_list_core+0x22d/0x250
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  netif_receive_skb_list_internal+0x1a3/0x2d0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? e1000_clean_rx_irq+0x2fa/0x4c0 [e1000]
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock_irqrestore+0x11/0x60
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  napi_complete_done+0x74/0x1c0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  e1000_clean+0x7c/0x250 [e1000]
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __napi_poll+0x33/0x200
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  net_rx_action+0x181/0x2e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __napi_schedule+0xb3/0xc0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  handle_softirqs+0xdb/0x340
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? srso_return_thunk+0x5/0x5f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? _raw_spin_unlock+0xe/0x40
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __irq_exit_rcu+0xd9/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  irq_exit_rcu+0xe/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  common_interrupt+0xa4/0xb0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </IRQ>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  asm_common_interrupt+0x27/0x40
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:pv_native_safe_halt+0xb/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 22 d7 31 ff e9 16 31 01 00 66 0f 1f 44 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 eb 07 0f 00 2d f9 8e 39 00 fb f4 <e9> f0 30 01 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 83
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0018:ffffffffa0603e18 EFLAGS: 00010246
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000000 RBX: 0000000000000000 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffffffa0603e20 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffffffffa060fb40
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000000 R14: 0000000020ba4000 R15: 000000000008a000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? default_idle+0x9/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  arch_cpu_idle+0x9/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  default_idle_call+0x2c/0xf0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  cpuidle_idle_call+0x11c/0x1f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  do_idle+0x97/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  cpu_startup_entry+0x2a/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  rest_init+0xde/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? acpi_enable_subsystem+0xe6/0x2a0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? static_key_disable+0x1f/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 763520215291 wd_nsec: 763519810976
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  arch_call_rest_init+0xe/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  start_kernel+0x354/0x450
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  x86_64_start_reservations+0x18/0x30
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  x86_64_start_kernel+0xbf/0x110
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  secondary_startup_64_no_verify+0x184/0x18b
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Sending NMI from CPU 0 to CPUs 1:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: NMI backtrace for cpu 1
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CPU: 1 PID: 2245 Comm: containerd-shim Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:kmem_cache_alloc_node+0xe9/0x370
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 02 00 00 41 83 fd ff 74 10 48 8b 00 48 c1 e8 36 41 39 c5 0f 85 f1 01 00 00 41 8b 47 28 49 8b 9f b8 00 00 00 49 8b 37 48 01 f8 <48> 33 18 48 89 c1 48 89 f8 48 0f c9 48 31 cb 48 8d 8a 00 20 00 00
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0000:ffffc9f2800f0cd0 EFLAGS: 00010282
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: ffff892279ba4420 RBX: 9d483e4dc5785bbb RCX: ffffc9f2800f0d77
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 000000017494e001 RSI: 000000000003ded0 RDI: ffff892279ba42c0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f2800f0d18 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: ffff89226f4b4400 R11: 0000000000000000 R12: 0000000000082820
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 00000000ffffffff R14: 00000000000002c0 R15: ffff8922412a7600
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: FS:  000000c000216098(0000) GS:ffff8922bdd00000(0000) knlGS:0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: CR2: 000075909616b000 CR3: 0000000003320000 CR4: 00000000000506f0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Call Trace:
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <IRQ>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? enqueue_entity+0xd9/0x550
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? kmalloc_reserve+0x9f/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  kmalloc_reserve+0x9f/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __alloc_skb+0x8a/0x1b0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ndisc_alloc_skb+0x45/0xc0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ndisc_send_rs+0xb9/0x140
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  addrconf_rs_timer+0xe1/0x290
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? next_expiry_recalc+0xa4/0x130
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_addrconf_rs_timer+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  call_timer_fn+0x2a/0x160
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  ? __pfx_addrconf_rs_timer+0x10/0x10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __run_timers+0x262/0x300
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  run_timer_softirq+0x1d/0x40
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  handle_softirqs+0xdb/0x340
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  __irq_exit_rcu+0xd9/0x100
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  irq_exit_rcu+0xe/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  sysvec_apic_timer_interrupt+0x92/0xd0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </IRQ>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  <TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  asm_sysvec_apic_timer_interrupt+0x1b/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0010:irqentry_exit_to_user_mode+0x8a/0x1e0
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: 74 bf da 01 89 c0 48 0f a3 02 0f 82 38 01 00 00 65 48 8b 04 25 80 43 03 00 48 8b 18 f7 c3 0e 30 02 00 74 a2 fb 0f 1f 44 00 00 <f6> c3 08 0f 85 86 00 00 00 f6 c7 10 0f 85 8b 00 00 00 f6 c7 20 0f
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 0000:ffffc9f280deff00 EFLAGS: 00010202
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000000008 RBX: 0000000000000008 RCX: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffffc9f280deff58
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: ffffc9f280deff18 R08: 0000000000000000 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffff89224a1ca900
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: ffffc9f280deff58 R14: 0000000000000000 R15: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  irqentry_exit+0x43/0x50
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  sysvec_reschedule_ipi+0x69/0x110
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  asm_sysvec_reschedule_ipi+0x1b/0x20
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RIP: 0033:0x413576
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: Code: cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc 49 3b 66 10 0f 86 a0 00 00 00 55 48 89 e5 48 83 ec 18 31 c9 86 08 <f6> c1 01 74 7d 4c 89 74 24 10 f6 c1 02 74 0f 48 89 44 24 28 e8 91
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RSP: 002b:000000c00004af28 EFLAGS: 00010246
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RAX: 0000000000bf5f70 RBX: 0000000000bf4860 RCX: 0000000000000001
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RDX: 0000000000000001 RSI: 000000c000042f08 RDI: 000000c000082540
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: RBP: 000000c00004af40 R08: 0000000000000001 R09: 0000000000000000
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R10: 0000000000000000 R11: 0000000000000212 R12: 000000c0001cdd10
+Dec 24 03:39:57 srv-akademik-250660121088 kernel: R13: 0000000000000001 R14: 000000c000082540 R15: 0000000000000003
+Dec 24 03:39:57 srv-akademik-250660121088 kernel:  </TASK>
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-logind.service - User Login Management...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: start operation timed out. Terminating.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Failed with result 'timeout'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Failed to start systemd-udevd.service - Rule-based Manager for Device Events and Files.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: start operation timed out. Terminating.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: start operation timed out. Terminating.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: start operation timed out. Terminating.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: start operation timed out. Terminating.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-udevd.service: Scheduled restart job, restart counter is at 2.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: Failed with result 'timeout'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Failed to start systemd-resolved.service - Network Name Resolution.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Failed with result 'timeout'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Failed to start systemd-timesyncd.service - Network Time Synchronization.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Failed with result 'timeout'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Failed to start systemd-logind.service - User Login Management.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-resolved.service: Scheduled restart job, restart counter is at 2.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-timesyncd.service: Scheduled restart job, restart counter is at 2.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-logind.service: Scheduled restart job, restart counter is at 2.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-resolved.service - Network Name Resolution...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-timesyncd.service - Network Time Synchronization...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: modprobe@drm.service: Deactivated successfully.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Finished modprobe@drm.service - Load Kernel Module drm.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd-journald[29880]: Received SIGTERM from PID 1 (systemd).
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-logind.service - User Login Management...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Started systemd-udevd.service - Rule-based Manager for Device Events and Files.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: Failed with result 'timeout'.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Failed to start systemd-journald.service - Journal Service.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 2.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Starting systemd-journald.service - Journal Service...
+Dec 24 03:39:57 srv-akademik-250660121088 systemd-journald[29949]: Collecting audit messages is disabled.
+Dec 24 03:39:57 srv-akademik-250660121088 systemd[1]: Started systemd-journald.service - Journal Service.
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 71s! [containerd-shim:2185]
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: Modules linked in: nf_conntrack_netlink xt_nat veth xt_MASQUERADE bridge stp llc xfrm_user xfrm_algo xt_set ip_set nft_chain_nat nf_nat qrtr vxlan ip6_udp_tunnel udp_tunnel overlay snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr vmwgfx snd_pcm intel_rapl_common snd_timer joydev snd i2c_piix4 soundcore drm_ttm_helper ttm vboxguest input_leds serio_raw mac_hid cfg80211 ip6t_REJECT nf_reject_ipv6 xt_hl ip6t_rt ipt_REJECT nf_reject_ipv4 xt_LOG nf_log_syslog nft_limit xt_limit xt_addrtype xt_tcpudp xt_conntrack nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nft_compat nf_tables binfmt_misc sch_fq_codel dm_multipath msr efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 btrfs blake2b_generic raid10 raid456 async_raid6_recov async_memcpy async_pq async_xor async_tx xor raid6_pq libcrc32c raid1 raid0 crct10dif_pclmul crc32_pclmul polyval_clmulni polyval_generic ghash_clmulni_intel ahci e1000 sha256_ssse3 sha1_ssse3 vga16fb video libahci vgastate psmouse pata_acpi wmi hid_generic usbhid hid aesni_intel
+Dec 24 03:41:47 srv-akademik-250660121088 kernel:  crypto_simd cryptd
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: CPU: 0 PID: 2185 Comm: containerd-shim Tainted: G             L     6.8.0-163-generic #163-Ubuntu
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: RIP: 0033:0x427d64
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: Code: 89 44 24 08 66 90 e8 9b d7 04 00 48 8b 44 24 08 e9 91 fe ff ff cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc 49 3b 66 10 <0f> 86 60 01 00 00 55 48 89 e5 48 83 ec 30 39 1d 48 74 7e 00 74 08
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: RSP: 002b:000000c000083c68 EFLAGS: 00010202
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: RAX: 0000000000bf4874 RBX: 0000000000000088 RCX: 0000000000000001
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: 000000c00030c1c0
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: RBP: 000000c000083e88 R08: 0000000000000001 R09: 0000000000000000
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: R10: 000000c000239e98 R11: 0000000000000206 R12: 000000c000239e98
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: R13: 000071fee0e0b208 R14: 000000c00030c1c0 R15: 0000000000000007
+Dec 24 03:41:47 srv-akademik-250660121088 kernel: FS:  000000c000281098 GS:  0000000000000000
+Dec 24 03:41:50 srv-akademik-250660121088 systemd-journald[29949]: File /var/log/journal/30d1ade2eef74e0d81b904bfd4e3a685/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+Dec 24 03:42:20 srv-akademik-250660121088 kernel: BTRFS info (device loop0): last unmount of filesystem 67d2a424-5850-43c7-b822-f3f93ad44f54
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered disabled state
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: veth4986555: renamed from eth0
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered disabled state
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: vethf55a8db (unregistering): left allmulticast mode
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: vethf55a8db (unregistering): left promiscuous mode
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 1(vethf55a8db) entered disabled state
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: veth19df854: renamed from eth0
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered disabled state
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered disabled state
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: veth89e3dec (unregistering): left allmulticast mode
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: veth89e3dec (unregistering): left promiscuous mode
+Dec 24 03:42:21 srv-akademik-250660121088 kernel: br-d240d5f80ae9: port 2(veth89e3dec) entered disabled state
+Dec 24 03:42:22 srv-akademik-250660121088 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Dec 24 03:42:22 srv-akademik-250660121088 systemd-shutdown[1]: Syncing filesystems and block devices.
+Dec 24 03:42:22 srv-akademik-250660121088 systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+Dec 24 03:42:22 srv-akademik-250660121088 systemd-journald[29949]: Received SIGTERM from PID 1 (systemd-shutdow).

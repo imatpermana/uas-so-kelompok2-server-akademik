@@ -1,0 +1,46 @@
+# Proyek UAS SO: Mini SIAKAD dikontainerkan (Nginx + API Python + SQLite di volume Btrfs)
+services:
+  api:
+    build: ./api
+    environment:
+      BACKLOG: "512"
+    init: true
+    container_name: uas-api
+    volumes:
+      - /srv/data-siakad/data:/data
+    cpus: 1.0
+    mem_limit: 256m
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks: [dalam]
+  nginx:
+    image: nginxinc/nginx-unprivileged:1.27-alpine
+    container_name: uas-nginx
+    ports:
+      - "8081:8080"
+      - "8443:8443"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./web:/usr/share/nginx/html:ro
+      - ./nginx/tls.conf:/etc/nginx/conf.d/tls.conf:ro
+      - ./nginx/tls:/etc/nginx/tls:ro
+    depends_on: [api]
+    cpus: 0.5
+    mem_limit: 64m
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks: [dalam]
+networks:
+  dalam: {}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Mini SIAKAD</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6fa; color: #1f2937; }
+  header { background: #1f3864; color: #fff; padding: 16px 24px; }
+  header small { opacity: .8; }
+  main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+  .kartu { background: #fff; border-radius: 10px; padding: 16px 20px; margin-bottom: 16px;
+           box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  h2 { font-size: 1.05rem; margin-top: 0; color: #1f3864; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e5e7eb; }
+  th { background: #eef2f9; }
+  .penuh { color: #b91c1c; font-weight: 600; }
+  input, select, button { font: inherit; padding: 6px 10px; margin: 4px 4px 4px 0; }
+  button { background: #1f3864; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+  pre { background: #f3f4f6; padding: 10px; border-radius: 6px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<header>
+  <strong>Portal Mini SIAKAD</strong><br>
+  <small>Server praktikum Sistem Operasi — semua data fiktif</small>
+</header>
+<main>
+  <div class="kartu">
+    <h2>Status server</h2>
+    <pre id="status">memuat…</pre>
+  </div>
+  <div class="kartu">
+    <h2>Jadwal kuliah</h2>
+    <select id="hari">
+      <option>Senin</option><option>Selasa</option><option>Rabu</option><option>Kamis</option><option>Jumat</option>
+    </select>
+    <table>
+      <thead><tr><th>Kelas</th><th>Mata kuliah</th><th>Jam</th><th>Ruang</th><th>Dosen</th><th>Terisi/Kuota</th></tr></thead>
+      <tbody id="jadwal"></tbody>
+    </table>
+  </div>
+  <div class="kartu">
+    <h2>Isi KRS (uji coba)</h2>
+    <input id="nim" placeholder="NIM, mis. 2410001">
+    <input id="kode" placeholder="Kode kelas, mis. IF201-A">
+    <button id="kirim">Daftar</button>
+    <pre id="hasil">—</pre>
+  </div>
+</main>
+<script>
+async function muatStatus() {
+  try {
+    const r = await fetch('/api/status');
+    document.getElementById('status').textContent = JSON.stringify(await r.json(), null, 2);
+  } catch (e) { document.getElementById('status').textContent = 'API tidak dapat dihubungi: ' + e; }
+}
+async function muatJadwal() {
+  const hari = document.getElementById('hari').value;
+  const tb = document.getElementById('jadwal');
+  tb.innerHTML = '';
+  try {
+    const data = await (await fetch('/api/jadwal?hari=' + encodeURIComponent(hari))).json();
+    for (const k of data) {
+      const tr = document.createElement('tr');
+      const cells = [k.kode_kelas, k.nama_mk, k.jam, k.ruang, k.dosen, k.terisi + '/' + k.kuota];
+      cells.forEach((v, i) => {
+        const td = document.createElement('td');
+        td.textContent = v;
+        if (i === 5 && k.sisa_kuota <= 0) td.className = 'penuh';
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    }
+  } catch (e) { tb.innerHTML = '<tr><td colspan="6">Gagal memuat jadwal</td></tr>'; }
+}
+document.getElementById('hari').addEventListener('change', muatJadwal);
+document.getElementById('kirim').addEventListener('click', async () => {
+  const body = JSON.stringify({ nim: document.getElementById('nim').value.trim(),
+                                kode_kelas: document.getElementById('kode').value.trim() });
+  const r = await fetch('/api/krs', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body });
+  document.getElementById('hasil').textContent = r.status + ' ' + JSON.stringify(await r.json(), null, 2);
+  muatJadwal();
+});
+muatStatus(); muatJadwal();
+</script>
+</body>
+</html>
